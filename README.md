@@ -32,7 +32,7 @@ This is a translation patch for the Japanese PS2 game ドラゴンクエスト�
 
 This is curated MTL with a lot of effort to make it look pretty and for it to flow well. The story and script is pretty simple so there's not much that's getting lost in MTL translation to be honest. Examining objects and monster companion dialogue has a lot more MTL without my input though but this stuff is like 15k lines of different ways for monsters to say "I leveled up!" etc  Sometimes they give out tips for monster synthesis so I made sure to comb over those so they at least get those correct, I want to flesh this area out more but it's gonna be later on.
 
-All of the translated graphics/textures such as the title screens, button prompts, and other various images of text like the loading screens were done by hand from me and created in GIMP.
+All of the translated graphics/textures such as the title screens, button prompts, and other various images of text like the loading screens were done by hand from me and created in GIMP. AI was used for python scripts to get the translated dialogue into the game's resource files and to address the bugs below.
 
 Various emulation bugs with PCSX2 have been addressed with this translation patch as well:
 - Fixed a cosmetic bug where Yangus would fall through some geometry in a few houses while exiting them.
@@ -42,4 +42,4 @@ Various emulation bugs with PCSX2 have been addressed with this translation patc
 
 This patch also includes a change to increase the amount of characters the file/house/monster companion names can have from 4 (5 for monsters) to 8 for all of them.
 
-Well that's about it, game is playable from title screen to credits and post-game. I'll chip away at this a bit more sometime later on after compiling issues after a while so cya
+Well that's about it for now, the entirety of the game from title screen to postgame credits is in. Beta status will be to compile any bugs that show up for people and to go over the side companion dialogue later on.
